@@ -245,6 +245,8 @@ University of Waterloo
 15-27 October 2026
 :::
 [[🇨🇦]{.flag} Waterloo, Ontario, Canada]{.entry-loc}
+
+**Activities**: methodological consultations with Prof. Roy Brouwer, an expert in water economics; seminar; initial talks on an Erasmus programme between AGH and the University of Waterloo.
 :::
 :::
 
@@ -260,6 +262,8 @@ Umeå University
 28 August - 3 September 2026
 :::
 [[🇸🇪]{.flag} Umeå, Sweden]{.entry-loc}
+
+**Activities**: seminar for the CERE research group; discussion on joint research and possible collaboration; initial talks on an Erasmus programme between AGH and Umeå University.
 :::
 :::
 
@@ -275,6 +279,8 @@ George Washington University
 23-27 February 2026
 :::
 [[🇺🇸]{.flag} Washington, D.C., United States]{.entry-loc}
+
+**Activities**: methodological consultations on Dynamic Inoperability Input-Output Models (DIIM) with Prof. Joost R. Santos; meeting with World Bank economists; participation in a public doctoral defence.
 :::
 :::
 
