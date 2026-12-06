@@ -56,10 +56,13 @@ recovery path. The point is to move the question from after to before: to let a 
 simulated rather than surveyed, and mitigation strategies compared before they are needed. You can
 read more about my research [here](research.qmd).
 
-Alongside this I have been a research assistant in the POLPAN project at the Institute of
-Philosophy and Sociology of the Polish Academy of Sciences since 2024, working on statistical
-analysis of the 1988-2023 longitudinal panel. I also sit on the Discipline Council for Economics
-and Finance at AGH.
+Alongside this, since December 2026 I have been a research assistant in the SONATA BIS project at
+the Faculty of Economic Sciences, University of Warsaw, where I work on survey data and discrete
+choice experiments on students' preferences related to learning, education and future careers.
+Before that, from 2024 to 2026, I was a research assistant in the POLPAN project at the Institute
+of Philosophy and Sociology of the Polish Academy of Sciences, working on statistical analysis of
+the 1988-2023 longitudinal panel. I also sit on the Discipline Council for Economics and Finance
+at AGH.
 
 ## Education
 
