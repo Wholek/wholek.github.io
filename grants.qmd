@@ -39,16 +39,39 @@ Principal Investigator · AGH University Mini-Grant for Research Projects Conduc
 
 ::: {.entry}
 ::: {.entry-date}
+12/2026 - present
+:::
+::: {.entry-body}
+::: {.entry-title}
+Research Assistant in the SONATA BIS project
+:::
+::: {.entry-org}
+Faculty of Economic Sciences, University of Warsaw, Poland
+:::
+
+- Funder: National Science Centre (NCN), SONATA BIS-HS, "*Preferences and incentives for effective human capital development: an economic and neuropsychological approach*" (PI: Tomasz Gajderowicz)
+- Designing discrete choice experiments and survey modules measuring students' preferences related to learning, education and future careers
+- Preparing, cleaning and integrating large-scale survey data on students' preferences and competencies
+- Conducting econometric analyses of the data, in particular with discrete choice and multilevel models
+- Interpreting the results, including those of experiments on non-invasive brain stimulation and learning-related preferences, and preparing scientific publications
+:::
+:::
+
+::: {.entry}
+::: {.entry-date}
 10/2024 - 10/2026
 :::
 ::: {.entry-body}
 ::: {.entry-title}
-Structures and Futures: the Polish Panel Study POLPAN 1988-2023
+Research Assistant in the POLPAN project
 :::
 ::: {.entry-org}
-Research Assistant · Institute of Philosophy and Sociology, Polish Academy of Sciences
+Institute of Philosophy and Sociology, Polish Academy of Sciences, Warsaw, Poland
 :::
-Statistical analysis and data modelling on the longitudinal POLPAN dataset, and harmonisation of
-the 1988-2023 database.
+
+- Funder: National Science Centre (NCN), OPUS grant no. 2022/45/B/HS6/04090 "*Structures and Futures: The Polish Panel Study POLPAN 1988-2023*" (PI: Irina Tomescu-Dubrow)
+- Conducted statistical analyses and data modelling on the longitudinal POLPAN panel; harmonised the 1988-2023 database with data scientists, ensuring high data integrity and variable consistency
+- Co-authored bilingual (PL/EN) documentation for multiple study waves, including the 2023 edition
+- Supported the management of the POLPAN Lab (team meetings, seminars, publications); contributed analyses and validation to chapters of the monograph on changes in Polish society 2013-2023 (in preparation)
 :::
 :::
