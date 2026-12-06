@@ -123,15 +123,15 @@ International Input-Output Association
 
 ::: {.entry}
 ::: {.entry-date}
-since 2026
+2026 - present
 :::
 ::: {.entry-body}
 ::: {.entry-title}
 Ad-hoc reviewer
 :::
-::: {.entry-org}
-*Science and Engineering Journal* (SciEnggJ)
-:::
+
+- *Science and Engineering Journal* (SciEnggJ), 2026-present (1 review).
+- *International Journal of Development Issues*, 2026-present (1 review).
 :::
 :::
 
