@@ -19,7 +19,7 @@ Drought Economic Shocks in Interconnected Economies: A Multi-Scale Input-Output 
 Principal Investigator · PRELUDIUM 25, National Science Centre (NCN)
 :::
 
-![](images/ncn-logo.webp){.ncn-logo fig-alt="Logo of the National Science Centre (Narodowe Centrum Nauki)"}
+![](images/ncn-logo.webp){.ncn-logo fig-alt="Logo of the National Science Centre, Poland"}
 
 Over the two years of the project, I plan to:
 
