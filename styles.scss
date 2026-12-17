@@ -1072,12 +1072,12 @@ main.content ul li { margin-bottom: .3rem; }
 // tekstu wpisu, nigdy szerszy niż kolumna.
 main.content img.ncn-logo {
   display: block;
-  height: 30px;
+  height: 40px;
   width: auto;
   max-width: 100%;
-  margin: .6rem 0 .9rem;
+  margin: .8rem auto 1rem;
 }
-main.content figure:has(> img.ncn-logo) { margin: 0; }
+main.content figure:has(> img.ncn-logo) { margin: 0; text-align: center; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
