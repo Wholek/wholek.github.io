@@ -16,12 +16,14 @@ December
 :::
 ::: {.entry-body}
 ::: {.entry-title}
-Assessing Systemic Drought Risk in Poland: Integrating Nature Value-at-Risk with Dynamic Inoperability Input-Output Modeling [upcoming]{.pub-status}
+Assessing Systemic Drought Risk in Poland: Integrating Nature Value-at-Risk with Dynamic Inoperability Input-Output Modeling
 :::
 ::: {.entry-org}
 2026 SRA Annual Meeting, Society for Risk Analysis · oral presentation
 :::
 [[🇺🇸]{.flag} Atlanta, United States]{.entry-loc}
+
+**Award**: Student Merit Award from the Society for Risk Analysis and its Economics and Benefits Analysis Specialty Group
 :::
 :::
 
@@ -302,7 +304,7 @@ George Washington University
 (function () {
   const stops = [
     {lat: 33.7590, lon: -84.3933, place: "Atlanta, United States", type: "talk",
-     events: ["2026 - 2026 SRA Annual Meeting, Society for Risk Analysis (upcoming)"]},
+     events: ["2026 - 2026 SRA Annual Meeting, Society for Risk Analysis "]},
     {lat: 51.7592, lon: 19.4560, place: "Łódź, Poland", type: "talk",
      events: ["2026 - MASEP: Measurement and Assessment of Social and Economic Phenomena"]},
     {lat: 52.3753, lon: 20.9356, place: "Jabłonna, Poland", type: "talk",
