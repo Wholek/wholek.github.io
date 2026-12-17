@@ -70,6 +70,8 @@ format:
       - cosmo
       - styles.scss
     toc: false
+    filters:
+      - date-range.lua   # zakresy dat we wpisach: początek, wyśrodkowany myślnik, koniec
     anchor-sections: false
     smooth-scroll: true
     link-external-newwindow: true

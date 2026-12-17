@@ -671,6 +671,15 @@ main.content .maplegend p { margin: 0; }
   letter-spacing: -.01em;
 }
 
+// Zakres dat (filtr date-range.lua): początek, wyśrodkowany myślnik i koniec w trzech
+// liniach; myślnik stoi na środku najszerszej z dat.
+.entry-date .dr {
+  display: inline-grid;
+  justify-items: start;
+  row-gap: .05rem;
+}
+.entry-date .dr-sep { justify-self: center; }
+
 // Nagłówek roku nad grupą wpisów (Talks & Visits). W grupie wpisy mają
 // w kolumnie daty już tylko miesiąc.
 main.content section.year-head > h3 {
@@ -952,6 +961,10 @@ main.content ul li { margin-bottom: .3rem; }
   main.content a.navcard-label { min-height: 0; padding: .75rem; }
 
   .entry-date { padding-top: 0; }
+
+  // Data stoi tu nad tytułem: zakres w jednej linii.
+  .entry-date .dr { display: inline; }
+  .entry-date .dr-sep { margin-inline: .4em; }
 
   .linklist-label {
     display: block;
