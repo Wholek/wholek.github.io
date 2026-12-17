@@ -23,7 +23,7 @@ AGH University of Krakow
 
 ::: {.entry}
 ::: {.entry-date}
-2026
+11/2026 - 12/2026
 :::
 ::: {.entry-body}
 ::: {.entry-title}
@@ -33,7 +33,7 @@ Science-Up Mentoring Programme
 Blisko Nauki
 :::
 Participant in the mentoring programme for students and doctoral students with research
-experience: 4th edition, Research Advanced track.
+experience: 4th edition, Research Advanced track. The programme included 5 meetings.
 :::
 :::
 
