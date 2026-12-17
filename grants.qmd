@@ -71,7 +71,7 @@ Research Assistant in the SONATA BIS project
 Faculty of Economic Sciences, University of Warsaw, Poland
 :::
 
-- Funder: National Science Centre (NCN), SONATA BIS-HS grant no. 2021/42/E/HS4/00305 "*Preferences and incentives for effective human capital development: an economic and neuropsychological approach*" (PI: Tomasz Gajderowicz)
+- Funder: National Science Centre (NCN), SONATA BIS grant no. 2021/42/E/HS4/00305 "*Preferences and incentives for effective human capital development: an economic and neuropsychological approach*" (PI: Tomasz Gajderowicz)
 - Designing discrete choice experiments and survey modules measuring students' preferences related to learning, education and future careers
 - Preparing, cleaning and integrating large-scale survey data on students' preferences and competencies
 - Conducting econometric analyses of the data, in particular with discrete choice and multilevel models
