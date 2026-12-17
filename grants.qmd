@@ -19,13 +19,13 @@ Drought Economic Shocks in Interconnected Economies: A Multi-Scale Input-Output 
 Principal Investigator · PRELUDIUM 25, National Science Centre (NCN)
 :::
 
-![](images/ncn-logo.webp){.ncn-logo fig-alt="Logo of the National Science Centre, Poland"}
-
 Over the two years of the project, I plan to:
 
 - develop a Multi-Regional Dynamic Inoperability Input-Output Model (MR-DIIM) that traces how drought losses spread and build up over time,
 - map how Polish regions depend on water and exchange "virtual water",
 - assess how exposed Poland is, both to its own droughts and to droughts affecting its EU trading partners.
+
+![](images/ncn-logo-en.webp){.ncn-logo fig-alt="Logo of the National Science Centre, Poland"}
 :::
 :::
 
