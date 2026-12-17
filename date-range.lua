@@ -1,5 +1,5 @@
--- Zakres dat we wpisie (.entry-date) zapisany w źródle jako "A - B" składa się
--- w trzy linie: A, wyśrodkowany myślnik, B (np. 01/2025, -, 06/2025). Źródło
+-- Zakres dat z miesiącami we wpisie (.entry-date), zapisany w źródle jako "A - B",
+-- składa się w trzy linie: A, wyśrodkowany myślnik, B (np. 01/2025, -, 06/2025). Źródło
 -- zostaje proste; wygląd (trzy linie na komputerze, jedna linia na telefonie)
 -- załatwia styles.scss (.dr).
 function Div(el)
@@ -8,7 +8,9 @@ function Div(el)
     if b.t == 'Para' or b.t == 'Plain' then
       local txt = pandoc.utils.stringify(b)
       local from, to = txt:match('^(.-) %- (.+)$')
-      if from and to then
+      -- same lata (np. 2026 - 2027) zostają w jednej linii, bez zmian
+      local years_only = from and to and from:match('^%d%d%d%d$') and to:match('^%d%d%d%d$')
+      if from and to and not years_only then
         el.content[i] = pandoc.Plain({
           pandoc.Span({
             pandoc.Span({pandoc.Str(from)}, pandoc.Attr('', {'dr-from'})),
