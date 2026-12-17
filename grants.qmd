@@ -16,14 +16,14 @@ page-layout: article
 Drought Economic Shocks in Interconnected Economies: A Multi-Scale Input-Output Analysis From Polish Regions to the European Union
 :::
 ::: {.entry-org}
-Principal Investigator · PRELUDIUM 25, National Science Centre (NCN) · Faculty of Management, AGH University of Krakow
+Principal Investigator · PRELUDIUM 25, National Science Centre (NCN)
 :::
 
 ![](images/ncn-logo.webp){.ncn-logo fig-alt="Logo of the National Science Centre (Narodowe Centrum Nauki)"}
 
-Drought is no longer only an agricultural problem. Its effects travel along supply chains to other sectors, regions and countries. Over the two years of the project, I plan to:
+Over the two years of the project, I plan to:
 
-- develop a Multi-Regional Dynamic Inoperability Input-Output Model (MR-DIIM) that traces how these losses spread and build up over time,
+- develop a Multi-Regional Dynamic Inoperability Input-Output Model (MR-DIIM) that traces how drought losses spread and build up over time,
 - map how Polish regions depend on water and exchange "virtual water",
 - assess how exposed Poland is, both to its own droughts and to droughts affecting its EU trading partners.
 :::
