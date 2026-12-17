@@ -19,6 +19,8 @@ Drought Economic Shocks in Interconnected Economies: A Multi-Scale Input-Output 
 Principal Investigator · PRELUDIUM 25, National Science Centre (NCN) · Faculty of Management, AGH University of Krakow
 :::
 
+![](images/ncn-logo.webp){.ncn-logo fig-alt="Logo of the National Science Centre (Narodowe Centrum Nauki)"}
+
 Drought is no longer only an agricultural problem. Its effects travel along supply chains to other sectors, regions and countries. Over the two years of the project, I plan to:
 
 - develop a Multi-Regional Dynamic Inoperability Input-Output Model (MR-DIIM) that traces how these losses spread and build up over time,

@@ -1068,6 +1068,17 @@ main.content ul li { margin-bottom: .3rem; }
   }
 }
 
+// Logo instytucji finansującej (np. NCN) pod wpisem grantu: niski, w skali szarości
+// tekstu wpisu, nigdy szerszy niż kolumna.
+main.content img.ncn-logo {
+  display: block;
+  height: 30px;
+  width: auto;
+  max-width: 100%;
+  margin: .6rem 0 .9rem;
+}
+main.content figure:has(> img.ncn-logo) { margin: 0; }
+
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
