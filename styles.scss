@@ -1090,7 +1090,15 @@ main.content img.ncn-logo {
   max-width: 100%;
   margin: .8rem auto 1rem;
 }
-main.content figure:has(> img.ncn-logo) { margin: 0; text-align: center; }
+main.content img.agh-logo {
+  display: block;
+  height: 88px;
+  width: auto;
+  max-width: 100%;
+  margin: .8rem auto 1rem;
+}
+main.content figure:has(> img.ncn-logo),
+main.content figure:has(> img.agh-logo) { margin: 0; text-align: center; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
