@@ -40,6 +40,8 @@ Endogenization of Households in an Environmentally Extended Input-Output Model: 
 ::: {.entry-org}
 Principal Investigator · AGH University Mini-Grant for Research Projects Conducted by PhD Students
 :::
+
+![](images/agh-logo.webp){.agh-logo fig-alt="Logo of AGH University of Krakow and the Research University Excellence Initiative"}
 :::
 :::
 
@@ -54,6 +56,8 @@ Analysis of the Direct, Indirect and Induced Economic Impacts of Drought in Pola
 ::: {.entry-org}
 Principal Investigator · AGH University Mini-Grant for Research Projects Conducted by PhD Students
 :::
+
+![](images/agh-logo.webp){.agh-logo fig-alt="Logo of AGH University of Krakow and the Research University Excellence Initiative"}
 :::
 :::
 
