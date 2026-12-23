@@ -40,20 +40,20 @@ map of where they took place.
 :::
 
 ::: {.navcard}
-[Teaching](teaching.qmd){.navcard-label}
-
-::: {.navcard-text}
-[Courses](teaching.qmd) in mathematics and quantitative methods that I teach at the Faculty of
-Management, AGH University of Krakow.
-:::
-:::
-
-::: {.navcard}
 [Grants](grants.qmd){.navcard-label}
 
 ::: {.navcard-text}
 [Funded projects](grants.qmd) in which I am the principal investigator, and research projects I
 have worked on.
+:::
+:::
+
+::: {.navcard}
+[Teaching](teaching.qmd){.navcard-label}
+
+::: {.navcard-text}
+[Courses](teaching.qmd) in mathematics and quantitative methods that I teach at the Faculty of
+Management, AGH University of Krakow.
 :::
 :::
 

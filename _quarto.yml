@@ -30,10 +30,10 @@ website:
             text: Publications
           - href: conferences.qmd
             text: Talks & Visits
-          - href: teaching.qmd
-            text: Teaching
           - href: grants.qmd
             text: Grants
+          - href: teaching.qmd
+            text: Teaching
           - href: other.qmd
             text: Other
       - href: industry.qmd
@@ -52,10 +52,10 @@ website:
           href: publications.qmd
         - text: "Talks & Visits"
           href: conferences.qmd
-        - text: "Teaching"
-          href: teaching.qmd
         - text: "Grants"
           href: grants.qmd
+        - text: "Teaching"
+          href: teaching.qmd
         - text: "Other"
           href: other.qmd
 
