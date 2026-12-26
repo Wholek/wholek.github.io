@@ -70,8 +70,9 @@ I studied at the Jagiellonian University in Krakow, where I completed a Bachelor
 (2020), a Master's in Applied Mathematics (2022) and a second Bachelor's, in Finance, Banking and
 Insurance (2022). In 2025 I completed an MBA at WSB University in Krakow. Since 2023 I have been a
 doctoral candidate in Economics and Finance at AGH University of Krakow, writing a dissertation on
-Input-Output models in disaster impact assessment under the supervision of Prof. Łukasz Lach and
-Dr Anna Dubel. In 2025 I took part in TopMinds, a mentoring programme run by the Polish-American
+Input-Output models in disaster impact assessment under the supervision of
+[Prof. Łukasz Lach](https://scholar.google.com/citations?user=tAxkhDcAAAAJ&hl=pl) and
+[Dr Anna Dubel](https://scholar.google.com/citations?user=GCTBGcEAAAAJ&hl=pl). In 2025 I took part in TopMinds, a mentoring programme run by the Polish-American
 Fulbright Commission and Top 500 Innovators.
 
 ## Industry
